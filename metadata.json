@@ -1,0 +1,6 @@
+{
+  "name": "AURELIA SURFACES & INTERIORS",
+  "description": "Editorial architectural showcase, surface specification catalog, and live project cost estimator for porcelain slabs, hardwood/SPC flooring, metallic epoxy, marble, and interior finishes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

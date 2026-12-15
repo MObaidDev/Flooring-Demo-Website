@@ -1,0 +1,94 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  --color-alabaster: #F7F5F0;
+  --color-limestone: #EFECE6;
+  --color-slate-ink: #181816;
+  --color-stone-muted: #5C5A55;
+  --color-bronze: #9A5B36;
+  --color-forest-marble: #1E352F;
+  --color-hairline: #E2DDD5;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: #F7F5F0;
+    color: #181816;
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  body {
+    overflow-x: clip;
+    max-width: 100%;
+  }
+
+  /* Hide all vertical and horizontal scrollbars across browsers while preserving scroll behavior */
+  * {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  *::-webkit-scrollbar {
+    display: none;
+    width: 0;
+    height: 0;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Architectural crisp range slider */
+input[type="range"].aurelia-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 2px;
+  background: #D6D0C6;
+  outline: none;
+}
+
+input[type="range"].aurelia-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 0px;
+  background: #181816;
+  border: 1px solid #181816;
+  cursor: pointer;
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1), transform 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].aurelia-slider::-webkit-slider-thumb:hover {
+  background: #9A5B36;
+  border-color: #9A5B36;
+  transform: scale(1.1);
+}
+
+input[type="range"].aurelia-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 0px;
+  background: #181816;
+  border: 1px solid #181816;
+  cursor: pointer;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
